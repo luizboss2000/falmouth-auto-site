@@ -85,6 +85,16 @@
   footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   footer b{color:#fff}footer a{color:#cfd6dd}
   @media(max-width:860px){.svc-hero{grid-template-columns:1fr}.cols,.related{grid-template-columns:1fr}.nav-links{display:none}.burger{display:flex}.nav-cta .phone{display:none}}
+
+  /* MOBILE CALL / TEXT BAR */
+  .mbar{display:none}
+  @media(max-width:760px){
+    .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:80;gap:10px;background:#fff;border-top:1px solid #dde3e8;box-shadow:0 -4px 18px rgba(20,40,55,.10);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+    .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;height:50px;border-radius:12px;font-weight:700;font-size:17px;color:#fff;text-decoration:none}
+    .mbar .m-call{background:#e0291f}
+    .mbar .m-text{background:#3e7794}
+    body{padding-bottom:80px}
+  }
 </style>
 </head>
 <body>
@@ -121,8 +131,8 @@
   <img src="/images/shop-1.jpg" width="900" height="600" alt="Falmouth Auto Center, auto repair serving Mashpee, MA">
 </section>
 <section class="body wrap">
-  <p>Whatever your car needs, Falmouth Auto Center is a trusted, warranty-backed option for Mashpee drivers. We've been fixing cars on Cape Cod for 19 years &mdash; honestly, fairly, and right the first time.</p>
-  <p>From routine oil changes and tire service to brakes, A/C, exhaust and full engine and transmission diagnostics, we're a true one-stop shop. That means Mashpee drivers don't have to bounce between a tire place, a muffler shop and a dealer service desk &mdash; we handle it all under one roof, with one team that gets to know you and your vehicle.</p>
+  <p>Right next door to Mashpee, Falmouth Auto Center is an easy drive down Route 28 for people in New Seabury, Popponesset and around Mashpee Commons.</p>
+  <p>A lot of Mashpee drivers put real miles on their cars, commuting to Falmouth, Hyannis or off-Cape. We keep those cars on the road with oil changes, tires, brakes and diagnostics in one stop, so you are not running between a tire place, a muffler shop and a dealer.</p>
   <h2>Full-Service Auto Repair for Mashpee Drivers</h2>
   <p>One shop for everything your vehicle needs:</p>
   <div class="related">
@@ -134,14 +144,16 @@
 <a href="/services/exhaust">Exhaust Repair &rarr;</a>
 <a href="/contact">Get a Free Quote &rarr;</a>
 </div>
-  <h2>Why Mashpee Drivers Choose Us</h2>
-  <p>Mashpee drivers come to us because we do the job right the first time. With 19 years on the Cape, a 12-month warranty on every repair, and a 4.7-star rating across 100+ Google reviews, we've earned a reputation for honest work and fair prices. We'll always tell you the truth about what your car does and doesn't need, and we explain everything clearly &mdash; in English or Portuguese.</p>
+  <h2>Car Care for Mashpee Driving</h2>
+  <p>Mashpee commutes mean highway miles on Route 28 and Route 151, plus rotary traffic that is hard on brakes and tires. More miles means oil changes come around faster, and tire rotation and alignment matter more if you want your tires to last. If the check-engine light comes on during the commute, our diagnostics tell you what it actually is before you spend money guessing.</p>
+  <h2>Neighborhoods We Serve</h2>
+  <p>We work on cars for drivers all over Mashpee, including New Seabury, Popponesset, Mashpee Commons and Mashpee village. Every repair comes with our 12-month warranty, and we explain everything clearly, in English or Portuguese.</p>
   <div class="box" style="border-left-color:var(--gold)">
     <p style="margin-bottom:12px;font-style:italic">&ldquo;I have been to see these guys on three different occasions now. Each time was a timely and smooth experience. Very friendly and personable. I also feel they are very fair with prices.&rdquo; <strong style="font-style:normal">&mdash; Melissa W.</strong></p>
-    <p style="margin-bottom:0;font-style:italic">&ldquo;I called and they told me to send her right in. They checked the tires and sent her on her way. Thank you for understanding the little things!&rdquo; <strong style="font-style:normal">&mdash; Robert H.</strong></p>
+    <p style="margin-bottom:0px;font-style:italic">&ldquo;I called and they told me to send her right in. They checked the tires and sent her on her way. Thank you for understanding the little things!&rdquo; <strong style="font-style:normal">&mdash; Robert H.</strong></p>
   </div>
   <h2>How to Find Us</h2>
-  <p>From Mashpee, take Route 151 to Route 28 (East Falmouth Highway) &mdash; we're at 614 East Falmouth Hwy, just a short drive away. Cape Cod's salt air, summer traffic and cold winters are hard on any vehicle, so we help Mashpee drivers stay ahead of wear with honest maintenance and repairs done right the first time.</p>
+  <p>From Mashpee, take Route 151 to Route 28 (East Falmouth Highway) &mdash; we're at 614 East Falmouth Hwy, just a short drive away.</p>
   <div class="box" style="border-left-color:var(--steel)">
     <h3>Visit the shop</h3>
     <p style="margin-bottom:4px"><strong>Falmouth Auto Center</strong><br>614 East Falmouth Hwy, East Falmouth, MA 02536<br>
@@ -168,5 +180,11 @@ b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttr
 </script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+
+<!-- MOBILE CALL / TEXT BAR -->
+<nav class="mbar" aria-label="Call or text the shop">
+  <a href="tel:+15085480136" class="m-call"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg> Call</a>
+  <a href="sms:+15085480136" class="m-text"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 012 2v11a2 2 0 01-2 2H8l-5 4V5a2 2 0 011-2zm3 6v2h2V9H7zm4 0v2h2V9h-2zm4 0v2h2V9h-2z"/></svg> Text us</a>
+</nav>
 </body>
 </html>
